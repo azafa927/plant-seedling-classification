@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+data/*
+!data/README.md
+models/
+*.pth
+*.pkl
+*.zip
+*.z01
+*.z02
+*.z03
